@@ -70,7 +70,7 @@ Avec l'essor fulgurant de l'enseigne **Tasty Crousty** partout en France, les am
 ### <a id="contraintes-techniques"></a>4.1 Contraintes techniques
 - **Base de données unique :** : MariaDB / MySQL (`tasty_tracker_db`) hébergée de façon centralisée.
 - **Technologies imposées :**
-  - Client Lourd : C# (.NET) avec Windows Forms (WinForms) ou Windows Presentation Foundation (WPF) sous Visual Studio.
+  - Client Lourd : Flutter (Dart).
   - Accès aux données : Bibliothèque `MySqlConnector` / ADO.NET avec requêtes SQL préparées.
 - **Environnement et versioning :** Dépôt Git hébergé sur GitHub avec gestion des branches (`main`, `dev`, branches de fonctionnalités).
 
@@ -95,7 +95,7 @@ Avec l'essor fulgurant de l'enseigne **Tasty Crousty** partout en France, les am
 ![Carte mentale des fonctionnalités](Carte_mentale_des_fonctionnalites.png)
 
 ### <a id="diagramme-uml"></a>6.2 Diagramme des cas d'utilisation (UML)
-![Diagramme des cas d'utilisation](UML_StageLog.png)
+![Diagramme des cas d'utilisation](DiagrammeCasUtilisation.png)
 
 ### <a id="schema-bdd"></a>6.3 Modélisation de la base de données (MCD / MLD)
 ![BDD](Schema_de_baseV3.png)
