@@ -92,7 +92,7 @@ Avec l'essor fulgurant de l'enseigne **Tasty Crousty** partout en France, les am
 ## <a id="schemas-conception"></a>6. Schémas de conception
 
 ### <a id="carte-mentale"></a>6.1 Carte mentale des fonctionnalités
-![Carte mentale des fonctionnalités](Carte_mentale_des_fonctionnalites.png)
+![Schéma des fonctionnalités](Schema_des_fonctionnalites_v2.png)
 
 ### <a id="diagramme-uml"></a>6.2 Diagramme des cas d'utilisation (UML)
 ![Diagramme des cas d'utilisation](DiagrammeCasUtilisation.png)
