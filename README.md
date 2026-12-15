@@ -92,11 +92,11 @@ Avec l'essor fulgurant de l'enseigne **Tasty Crousty** partout en France, les am
 ## <a id="schemas-conception"></a>6. Schémas de conception
 
 ### <a id="carte-mentale"></a>6.1 Carte mentale des fonctionnalités
-![Schéma des fonctionnalités](Schema_des_fonctionnalites_v2.png)
+![Carte mentale des fonctionnalités](./_temp/Schema_des_fonctionnalites_v2.png)
 
 ### <a id="diagramme-uml"></a>6.2 Diagramme des cas d'utilisation (UML)
-![Diagramme des cas d'utilisation](DiagrammeCasUtilisation.png)
+![Diagramme des cas d'utilisation](./_temp/DiagrammeCasUtilisation.png)
 
 ### <a id="schema-bdd"></a>6.3 Modélisation de la base de données (MCD / MLD)
-![BDD](Schema_de_baseV3.png)
+![BDD](./_temp/BDD.png)
 * **Note de conception :** La base s'articule autour de 4 entités principales : `UTILISATEUR` (`id_utilisateur`, `pseudo`, `email`, `mot_de_passe`, `role`), `RESTAURANT` (`id_restaurant`, `nom`, `adresse`, `code_postal`, `ville`, `region`, `horaires`), `AVIS` (id_avis, note, commentaire, date_visite, prix_paye, id_utilisateur, id_restaurant) et `PRODUIT` (id_produit, nom_produit, categorie) relié aux avis via une table d'association `COMMANDER` (`0,n - 0,n`).
